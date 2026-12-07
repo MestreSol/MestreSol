@@ -2,12 +2,18 @@
 
 # Olá, eu sou João 👋
 
-### Fullstack Developer & Computer Engineer • Campinas, SP — Brasil
+### Desenvolvedor Full Stack & Engenheiro da Computação • Campinas, SP — Brasil
 
-Apaixonado por criar soluções que tornam a tecnologia acessível e eficiente para todos.
+Construo sistemas corporativos de grande escala (integrações com SAP, motores de regras em C#, APIs em NestJS) e, nas horas vagas, jogos e produtos web no meu estúdio, a **BIG O / Systempunk**.
 
-<a href="https://www.linkedin.com/in/jo%C3%A3o-vitor-ferreirab6a313199/">
+<a href="https://www.linkedin.com/in/joao-vitor-ferreira1/">
   <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://www.portfi.me/u/joao-ferreira">
+  <img src="https://img.shields.io/badge/Portfólio-portfi.me-111111.svg" alt="Portfólio"/>
+</a>
+<a href="https://systempunk.space">
+  <img src="https://img.shields.io/badge/Systempunk-systempunk.space-6B21A8.svg" alt="Systempunk"/>
 </a>
 <a href="https://instagram.com/@mestre.sol">
   <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white" alt="Instagram"/>
@@ -32,13 +38,60 @@ Apaixonado por criar soluções que tornam a tecnologia acessível e eficiente p
 
 <br>
 
-## 🏆 Destaques
+## 👨‍💻 Sobre mim
 
-<div align="center">
+- 🏢 Hoje atuo como consultor full stack em um **sistema de gestão de pedidos (OMS) multinacional**, integrado ao **SAP ECC/HANA**, com motor de regras em **C#**, BFF em **NestJS** e dados em **SQL / Cosmos DB / Azure Functions**.
+- 🎮 Fundei a **BIG O**, estúdio independente onde desenvolvo o **N.O.V.A.** (Unreal Engine 5) e os produtos web do universo **Systempunk**.
+- 🎓 Engenheiro da Computação (UniMetrocamp) e Técnico em Informática (ETEC).
+- 🎯 Foco atual: integração de sistemas e arquitetura de software.
 
-[![trophy](https://github-profile-trophy-eight.vercel.app/?username=MestreSol&theme=onedark&hide_border=true&column=-1)](https://github.com/ryo-ma/github-profile-trophy)
+## 🚀 Projetos em destaque
 
-</div>
+| Projeto | O que é | Stack |
+|---|---|---|
+| [**Portfi.me**](https://www.portfi.me/u/joao-ferreira) | Plataforma para criar e personalizar portfólios online, com páginas públicas, equipes e controle de permissões | Next.js · TypeScript · PostgreSQL |
+| [**N.O.V.A.**](https://nova.systempunk.space) | Jogo cooperativo de sobrevivência espacial (1 a 4 jogadores) em desenvolvimento | Unreal Engine 5 · C++ · Blueprints |
+| [**Systempunk**](https://systempunk.space) | Site do estúdio, bilíngue (PT/EN), com projetos, universo e devlogs | Next.js · TypeScript |
+| [**Gamebook Cósmico**](https://gamebook.systempunk.space) | Plataforma de livros-jogo de horror cósmico com contas de usuário | Next.js · TypeScript |
+| [**Escala de Servidores do Altar**](https://escala-indol.vercel.app) | App para organizar escalas de missa de acólitos, coroinhas e cerimoniários | Next.js · TypeScript · Docker |
+
+## 💻 Tech Stack
+
+**Linguagens**
+
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![SQL](https://img.shields.io/badge/SQL-%23025E8C.svg?style=for-the-badge&logo=microsoftsqlserver&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+
+**Back-end**
+
+![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![RESTful API](https://img.shields.io/badge/REST_API-%2302569B.svg?style=for-the-badge&logo=fastapi&logoColor=white)
+
+**Front-end**
+
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+
+**Bancos de Dados**
+
+![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Cosmos DB](https://img.shields.io/badge/Cosmos%20DB-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+
+**Cloud & DevOps**
+
+![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Azure Functions](https://img.shields.io/badge/Azure%20Functions-0062AD?style=for-the-badge&logo=azurefunctions&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-%230078D7.svg?style=for-the-badge&logo=azuredevops&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Linux](https://img.shields.io/badge/linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
+
+**Integrações & Dados**
+
+![SAP](https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+
+**Testes**
+
+![xUnit](https://img.shields.io/badge/xUnit-1E1E1E?style=for-the-badge&logo=dotnet&logoColor=white) ![Cypress](https://img.shields.io/badge/cypress-%23017335.svg?style=for-the-badge&logo=cypress&logoColor=white) ![Selenium](https://img.shields.io/badge/selenium-%2343B02A.svg?style=for-the-badge&logo=selenium&logoColor=white) ![Postman](https://img.shields.io/badge/postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+**Games**
+
+![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
+
+**Ferramentas & Metodologias**
+
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Scrum](https://img.shields.io/badge/Scrum-6BA539?style=for-the-badge&logo=scrumalliance&logoColor=white) ![UML](https://img.shields.io/badge/UML-CC2927?style=for-the-badge) ![GitHub Copilot](https://img.shields.io/badge/github_copilot-8957E5?style=for-the-badge&logo=github-copilot&logoColor=white)
 
 ## 📊 Estatísticas do GitHub
 
@@ -49,47 +102,9 @@ Apaixonado por criar soluções que tornam a tecnologia acessível e eficiente p
 
 [![Top Langs](https://github-readme-stats-rickstaa.vercel.app/api/top-langs/?username=MestreSol&theme=transparent&hide_border=true&card_width=1000)](https://github.com/anuraghazra/github-readme-stats)
 
-[![Mestre Sol's WakaTime stats](https://github-readme-stats-rickstaa.vercel.app/api/wakatime?username=mestresol&theme=transparent&hide_border=true&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
-
 [![Mestre Sol's github activity graph](https://github-readme-activity-graph-eight.vercel.app/graph?username=MestreSol&theme=react-dark)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 </div>
-
-> Os widgets acima usam instâncias públicas espelhadas do Vercel, pois as instâncias oficiais (`vercel.app` sem sufixo) estão retornando erro 402/503 por excesso de uso. Se algum widget parar de carregar novamente, o mais confiável é fazer o deploy da sua própria instância gratuita no Vercel a partir dos repositórios originais (linkados acima) e trocar a URL aqui.
-
-## 💻 Tech Stack
-
-**Linguagens**
-
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-%23025E8C.svg?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-
-**Backend & Frameworks**
-
-![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![RESTful API](https://img.shields.io/badge/REST_API-%2302569B.svg?style=for-the-badge&logo=fastapi&logoColor=white)
-
-**Bancos de Dados**
-
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![NoSQL](https://img.shields.io/badge/NoSQL-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-
-**Cloud & DevOps**
-
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-%230078D7.svg?style=for-the-badge&logo=azuredevops&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Linux](https://img.shields.io/badge/linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
-
-**Testes**
-
-![Selenium](https://img.shields.io/badge/selenium-%2343B02A.svg?style=for-the-badge&logo=selenium&logoColor=white) ![Cypress](https://img.shields.io/badge/cypress-%23017335.svg?style=for-the-badge&logo=cypress&logoColor=white) ![Postman](https://img.shields.io/badge/postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![xUnit](https://img.shields.io/badge/xUnit-1E1E1E?style=for-the-badge&logo=dotnet&logoColor=white)
-
-**Dados & BI**
-
-![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![Excel](https://img.shields.io/badge/excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-
-**Ferramentas & Metodologias**
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Scrum](https://img.shields.io/badge/Scrum-6BA539?style=for-the-badge&logo=scrumalliance&logoColor=white) ![UML](https://img.shields.io/badge/UML-CC2927?style=for-the-badge) ![AutoCAD](https://img.shields.io/badge/AutoCAD-E51050?style=for-the-badge&logo=autodesk&logoColor=white) ![Elastic Stack](https://img.shields.io/badge/Elastic%20Stack-005571?style=for-the-badge&logo=elastic&logoColor=white)
 
 ## 💰 Apoie o meu trabalho
 
